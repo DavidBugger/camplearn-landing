@@ -9,6 +9,8 @@ const links = [
   ['#partners', 'Partner'],
 ];
 
+import Image from 'next/image';
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -40,15 +42,7 @@ export default function Navbar() {
       }}>
         {/* Logo */}
         <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', textDecoration: 'none', zIndex: 10 }}>
-          <div style={{
-            width: 34, height: 34, background: 'var(--earth)', borderRadius: 8,
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            color: 'var(--gold)', fontSize: 13, fontWeight: 900,
-            fontFamily: 'var(--font-display)',
-          }}>▲</div>
-          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '1.25rem', color: 'var(--earth)', letterSpacing: '-0.02em' }}>
-            Camp<span style={{ color: 'var(--ochre)' }}>Learn</span>
-          </span>
+          <Image src="/logo-1.png" alt="CampLearn Logo" width={180} height={48} style={{ height: 48, width: 'auto' }} priority />
         </Link>
 
         {/* Desktop links */}

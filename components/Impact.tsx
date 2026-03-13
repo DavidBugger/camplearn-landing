@@ -3,10 +3,10 @@ import { useEffect, useRef } from 'react';
 import { useReveal } from '../hooks/useReveal';
 
 const stats = [
-  { count: 47, suffix: 'K+', label: 'Students actively learning across 18 countries' },
-  { count: 92, suffix: '%', label: 'Average curriculum completion vs 34% industry average' },
-  { count: 3.2, suffix: 'M+', label: 'Lessons delivered since 2021 — offline and online' },
-  { count: 78, suffix: '%', label: 'Students show measurable literacy gains within 6 months' },
+  { count: 5000, suffix: '+', label: 'Students targeted in initial pilot phase' },
+  { count: 100, suffix: '%', label: 'Curriculum alignment with national standards' },
+  { count: 10, suffix: '+', label: 'Committed partner centers and communities' },
+  { count: 24, suffix: '/7', label: 'Offline accessibility for uninterrupted learning' },
 ];
 
 const testimonials = [
@@ -49,8 +49,8 @@ export default function Impact() {
       <div style={{ position: 'absolute', bottom: -80, left: -60, width: 400, height: 400, borderRadius: '50%', background: 'radial-gradient(circle, rgba(168,72,40,0.1) 0%, transparent 70%)', pointerEvents: 'none' }} />
 
       <div className="section-inner">
-        <span className="section-tag reveal" style={{ color: 'var(--gold)' }}>Measurable Change</span>
-        <h2 className="section-headline reveal reveal-delay-1" style={{ color: 'var(--sand)' }}>The Numbers<br /><em>Don't Lie</em></h2>
+        <span className="section-tag reveal" style={{ color: 'var(--gold)' }}>Our Vision for Impact</span>
+        <h2 className="section-headline reveal reveal-delay-1" style={{ color: 'var(--sand)' }}>Scaling<br /><em>Education for All</em></h2>
 
         <div ref={counterRef} className="impact-stats" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.5rem', margin: '4rem 0' }}>
           {stats.map((s, i) => (

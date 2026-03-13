@@ -77,11 +77,11 @@ function PartnerCard({ badge, name, desc, features, cta, featured, delay }: {
         ))}
       </ul>
 
-      <button style={{ width: '100%', padding: '0.9rem', borderRadius: 12, fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', border: `1.5px solid ${featured ? 'var(--gold)' : 'var(--earth)'}`, background: featured ? 'var(--gold)' : 'transparent', color: featured ? 'var(--deep)' : 'var(--earth)', transition: 'all 0.25s', fontFamily: 'var(--font-body)' }}
+      <a href="https://wa.me/2348107701730?text=Hello%20CampLearn%21%20I%27m%20interested%20in%20learning%20more%20about%20your%20pilot%20program%20and%20partnership%20opportunities." style={{ width: '100%', padding: '0.9rem', borderRadius: 12, fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', border: `1.5px solid ${featured ? 'var(--gold)' : 'var(--earth)'}`, background: featured ? 'var(--gold)' : 'transparent', color: featured ? 'var(--deep)' : 'var(--earth)', transition: 'all 0.25s', fontFamily: 'var(--font-body)', textDecoration: 'none', textAlign: 'center', display: 'block' }}
         onMouseEnter={e => { e.currentTarget.style.background = featured ? 'var(--ochre)' : 'var(--earth)'; e.currentTarget.style.color = featured ? 'var(--deep)' : 'var(--sand)'; }}
         onMouseLeave={e => { e.currentTarget.style.background = featured ? 'var(--gold)' : 'transparent'; e.currentTarget.style.color = featured ? 'var(--deep)' : 'var(--earth)'; }}>
         {cta}
-      </button>
+      </a>
     </div>
   );
 }

@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 
 const cards = [
   { label: '📖 Active Session', title: 'Grade 6 Mathematics', desc: 'Fractions & Decimals — Module 3 of 8', fill: '68%', color: 'var(--gold)' },
@@ -14,7 +15,7 @@ export default function Hero() {
       <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: 'clamp(3rem, 5vw, 6rem) clamp(2rem, 4vw, 4rem) clamp(3rem, 5vw, 6rem) clamp(2rem, 5vw, 6rem)' }}>
 
         <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.6rem', fontFamily: 'var(--font-mono)', fontSize: '0.7rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--ochre)', marginBottom: '2rem', animation: 'fadeUp 0.8s ease 0.2s both', opacity: 0 }}>
-          <span style={{ width: 24, height: 2, background: 'var(--ochre)', display: 'inline-block', flexShrink: 0 }} />
+          <Image src="/logo-1.png" alt="" width={24} height={24} style={{ borderRadius: 4 }} />
           Education Without Limits
         </span>
 
@@ -28,7 +29,7 @@ export default function Hero() {
         </p>
 
         <div className="hero-actions" style={{ display: 'flex', gap: '1rem', alignItems: 'center', flexWrap: 'wrap', animation: 'fadeUp 0.8s ease 0.8s both', opacity: 0 }}>
-          <HoverLink href="#partners"
+          <HoverLink href="https://wa.me/2348107701730?text=Hello%20CampLearn%21%20I%27m%20interested%20in%20learning%20more%20about%20your%20pilot%20program%20and%20partnership%20opportunities."
             base={{ background: 'var(--earth)', color: 'var(--sand)', padding: '1rem 2.2rem', borderRadius: 100, fontWeight: 600, fontSize: '0.95rem', textDecoration: 'none', display: 'inline-block', transition: 'all 0.25s ease' }}
             hoverStyle={{ background: 'var(--ochre)', transform: 'translateY(-2px)', boxShadow: '0 8px 24px rgba(200,144,58,0.35)' }}>
             Start a Pilot Program
@@ -41,9 +42,9 @@ export default function Hero() {
         </div>
 
         <div style={{ display: 'flex', gap: '2.5rem', marginTop: '4rem', paddingTop: '3rem', borderTop: '1px solid var(--warm)', animation: 'fadeUp 0.8s ease 1s both', opacity: 0, flexWrap: 'wrap' }}>
-          {[['47K+', 'Students Reached'], ['92%', 'Curriculum Completion'], ['18', 'Countries Active']].map(([num, label]) => (
+          {[['Targeting 5K+', 'Pilot Learners'], ['Curriculum Ready', 'for Deployment'], ['3 Initial Locations', 'Phase 1']].map(([num, label]) => (
             <div key={label}>
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '2rem', fontWeight: 900, color: 'var(--earth)' }}>{num}</div>
+              <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 900, color: 'var(--earth)' }}>{num}</div>
               <div style={{ fontSize: '0.75rem', color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '0.08em', marginTop: '0.2rem' }}>{label}</div>
             </div>
           ))}
@@ -57,7 +58,7 @@ export default function Hero() {
         {/* Live badge */}
         <div style={{ position: 'absolute', top: '1.5rem', right: '1.5rem', zIndex: 10, background: 'var(--accent)', color: 'white', fontFamily: 'var(--font-mono)', fontSize: '0.6rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.4rem 0.9rem', borderRadius: 100, display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
           <span style={{ width: 6, height: 6, borderRadius: '50%', background: 'white', display: 'inline-block', animation: 'pulse 1.5s infinite' }} />
-          Live in 18 Countries
+          Preparing for Pilot Deployment
         </div>
 
         {/* Cards */}
